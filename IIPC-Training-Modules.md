@@ -4,7 +4,8 @@ Soon, this where you will find all of our training modules. Stay tuned!
 
 The Beginner Modules include: 
 
-1. Why Do We Archive the Web? (Presentation)
+1. Why Do We Archive the Web? (Presentation)  
+1a. [Here's a sample template to show you what it would link to](https://github.com/iipc/training/wiki/Training-Module-Template)
 2. What Are Web Archives? (Presentation)
 3. Main Concepts and Technologies: Overview (Presentation)  
 3a. Main Concepts and Technologies: Capture (Presentation)  
