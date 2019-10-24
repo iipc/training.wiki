@@ -8,9 +8,9 @@ General statements about target audience for this particular course and the begi
 ### How to Use and Customize These Materials
 Suggestions on use and customization - a bit of a repeat from homepage content but good to have here too. Suggestions on how to share back customized or translated versions. 
 ## Presentation Slides 
-Embedded slides/links to downloadable versions. (however we can make this work)
+Downloadable version [Sample](https://github.com/iipc/training/blob/master/SAMPLE%20TRAINING%20PRESENTATION.pptx) 
 ## Speaker Notes
-Embedded notes file and link to downloadable version.
+Downloadable version. [Sample] (https://github.com/iipc/training/blob/master/SAMPLE%20SPEAKER%20NOTES.docx) 
 ## Tools, References, and Related Resources
 Links to recommended tools, any references mentioned in slides to link to, additional resources.
 ## Credits
