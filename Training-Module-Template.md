@@ -10,7 +10,7 @@ Suggestions on use and customization - a bit of a repeat from homepage content b
 ## Presentation Slides 
 Downloadable version [Sample](https://github.com/iipc/training/blob/master/SAMPLE%20TRAINING%20PRESENTATION.pptx) 
 ## Speaker Notes
-Downloadable version. [Sample] (https://github.com/iipc/training/blob/master/SAMPLE%20SPEAKER%20NOTES.docx) 
+Downloadable version [Sample](https://github.com/iipc/training/blob/master/SAMPLE%20SPEAKER%20NOTES.docx) 
 ## Tools, References, and Related Resources
 Links to recommended tools, any references mentioned in slides to link to, additional resources.
 ## Credits
